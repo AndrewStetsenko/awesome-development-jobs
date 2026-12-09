@@ -29,10 +29,14 @@ Before getting started it is recommended that you brush up on the front end inte
 
 Here are list of job websites that are dedicated to remote jobs and listings.
 
+* [CareerBoom](https://careerboom.ai) - AI job search platform with resume and cover letter builders, job matching, and auto-apply.
+* [4 day week](https://4dayweek.io/)
+* [Career Vault](https://www.careervault.io/)
 * [Flexjobs](https://www.flexjobs.com/)
 * [Jobmote](http://jobmote.com/)
 * [Jobpresso](https://jobspresso.co/)
 * [Remote Base](https://remotebase.io/)
+* [Remotebond](https://remotebond.com/)
 * [Remote Coder](https://remotecoder.io/)
 * [Remote OK](https://remoteok.io/)
 * [Remotely Awesome Jobs](https://www.remotelyawesomejobs.com/)
@@ -61,6 +65,7 @@ A list of international job sites which are agnostic of country. Due to the inte
 
 * [AngelList](https://angel.co/jobs)
 * [Angular Jobs](http://angularjobs.com/)
+* [arbeitnow](https://arbeitnow.com/)
 * [Authentic Jobs](https://authenticjobs.com/)
 * [Awwwards](http://www.awwwards.com/jobs/)
 * [CodePen Jobs](http://codepen.io/jobs/)
@@ -101,11 +106,13 @@ Most of the ads are in Danish, but there's a very good chance finding internatio
 * [It Job Bank](https://www.it-jobbank.dk/)
 * [Job Index](https://it.jobindex.dk/?lang=en)
 * [The Hub](https://thehub.dk/) (startups)
-* [CPH FTW Jobs](https://cphftwjobs.wpengine.com/) (startups)
 * [StepStone](https://www.stepstone.dk/job/it)
 * [Work in Denmark](https://www.workindenmark.dk/)
-* [Jobzonen](http://www.jobzonen.dk/)
 * [Monster](http://www.monster.dk/job/sog/IT-softwareudvikling_4)
+
+## :de: Germany
+
+* [GermanTech Jobs](https://germantechjobs.de/) - Job board with tech jobs in Germany (with salary brackets)
 
 ## :switzerland: Switzerland
 
@@ -115,6 +122,7 @@ Most of the ads are in Danish, but there's a very good chance finding internatio
 
 A list of international job sites with a mixture of onsite and remote based positions.
 
+* [DevITjobs](https://devitjobs.uk/)
 * [Digital Oxford](http://www.digitaloxford.com/#jobs)
 * [Drupal UK Wanted](http://drupal.org.uk/wanted)
 * [Independent Jobs](http://independentjobs.independent.co.uk/searchjobs/)
